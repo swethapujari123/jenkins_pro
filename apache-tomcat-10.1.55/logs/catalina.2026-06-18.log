@@ -1,0 +1,53 @@
+18-Jun-2026 07:27:23.668 INFO [Handling POST /jenkins/manage/pluginManager/install from 106.213.86.147 : http-nio-8080-exec-28] hudson.PluginManager.install Starting installation of a batch of 1 plugins plus their dependencies
+18-Jun-2026 07:27:23.669 INFO [Handling POST /jenkins/manage/pluginManager/install from 106.213.86.147 : http-nio-8080-exec-28] hudson.model.UpdateSite$Plugin.deploy Adding dependent install of publish-over for plugin publish-over-ssh
+18-Jun-2026 07:27:23.669 INFO [Handling POST /jenkins/manage/pluginManager/install from 106.213.86.147 : http-nio-8080-exec-28] hudson.model.UpdateSite$Plugin.deploy Adding dependent install of jsch for plugin publish-over-ssh
+18-Jun-2026 07:27:23.671 INFO [Update center installer thread [#3]] hudson.model.UpdateCenter$DownloadJob.run Starting the installation of publish-over on behalf of Swethap
+18-Jun-2026 07:27:23.673 INFO [Update center installer thread [#3]] hudson.model.UpdateCenter$UpdateCenterConfiguration.download Downloading publish-over
+18-Jun-2026 07:27:24.051 INFO [Update center installer thread [#3]] hudson.model.UpdateCenter$DownloadJob.run Installation successful: publish-over
+18-Jun-2026 07:27:24.060 INFO [Update center installer thread [#3]] hudson.model.UpdateCenter$DownloadJob.run Starting the installation of jsch on behalf of Swethap
+18-Jun-2026 07:27:24.060 INFO [Update center installer thread [#3]] hudson.model.UpdateCenter$UpdateCenterConfiguration.download Downloading jsch
+18-Jun-2026 07:27:24.515 INFO [Update center installer thread [#3]] hudson.model.UpdateCenter$DownloadJob.run Installation successful: jsch
+18-Jun-2026 07:27:24.515 INFO [Update center installer thread [#3]] hudson.model.UpdateCenter$DownloadJob.run Starting the installation of publish-over-ssh on behalf of Swethap
+18-Jun-2026 07:27:24.515 INFO [Update center installer thread [#3]] hudson.model.UpdateCenter$UpdateCenterConfiguration.download Downloading publish-over-ssh
+18-Jun-2026 07:27:24.652 INFO [Update center installer thread [#3]] hudson.model.UpdateCenter$DownloadJob.run Installation successful: publish-over-ssh
+18-Jun-2026 07:27:24.663 INFO [Update center installer thread [#3]] hudson.model.UpdateCenter$CompleteBatchJob.run Completing installing of plugin batch…
+18-Jun-2026 07:27:25.299 INFO [pool-22-thread-1] jenkins.InitReactorRunner$1.onAttained Started initialization
+18-Jun-2026 07:27:25.300 INFO [pool-22-thread-1] jenkins.InitReactorRunner$1.onAttained Listed all plugins
+18-Jun-2026 07:27:25.300 INFO [pool-22-thread-1] jenkins.InitReactorRunner$1.onAttained Prepared all plugins
+18-Jun-2026 07:27:25.300 INFO [pool-22-thread-1] jenkins.InitReactorRunner$1.onAttained Started all plugins
+18-Jun-2026 07:27:25.300 INFO [pool-22-thread-1] jenkins.InitReactorRunner$1.onAttained Augmented all extensions
+18-Jun-2026 07:27:25.300 INFO [pool-22-thread-1] jenkins.InitReactorRunner$1.onAttained System config loaded
+18-Jun-2026 07:27:25.300 INFO [pool-22-thread-1] jenkins.InitReactorRunner$1.onAttained System config adapted
+18-Jun-2026 07:27:25.300 INFO [pool-22-thread-1] jenkins.InitReactorRunner$1.onAttained Loaded all jobs
+18-Jun-2026 07:27:25.300 INFO [pool-22-thread-1] jenkins.InitReactorRunner$1.onAttained Configuration for all jobs updated
+18-Jun-2026 07:27:25.300 INFO [pool-22-thread-1] jenkins.InitReactorRunner$1.onAttained Completed initialization
+18-Jun-2026 07:27:25.301 INFO [Update center installer thread [#3]] hudson.model.UpdateCenter$CompleteBatchJob.run Completed installation of 3 plugins in 1.6 sec
+18-Jun-2026 07:30:18.380 WARNING [Executor #1 for Built-In Node : executing Q1 Job #2] jenkins.plugins.publish_over.BPInstanceConfig.perform An exception was caught when invoking perform
+	jenkins.plugins.publish_over.BapPublisherException: Failed to find configuration named [] check the global configuration
+		at PluginClassLoader for publish-over//jenkins.plugins.publish_over.BPInstanceConfig.getConfiguration(BPInstanceConfig.java:106)
+		at PluginClassLoader for publish-over//jenkins.plugins.publish_over.BPInstanceConfig.perform(BPInstanceConfig.java:136)
+		at PluginClassLoader for publish-over//jenkins.plugins.publish_over.BPPlugin.perform(BPPlugin.java:126)
+		at jenkins.tasks.SimpleBuildStep.perform(SimpleBuildStep.java:123)
+		at hudson.tasks.BuildStepCompatibilityLayer.perform(BuildStepCompatibilityLayer.java:79)
+		at hudson.tasks.BuildStepMonitor$1.perform(BuildStepMonitor.java:20)
+		at hudson.model.AbstractBuild$AbstractBuildExecution.perform(AbstractBuild.java:817)
+		at hudson.model.AbstractBuild$AbstractBuildExecution.performAllBuildSteps(AbstractBuild.java:766)
+		at hudson.model.Build$BuildExecution.post2(Build.java:179)
+		at hudson.model.AbstractBuild$AbstractBuildExecution.post(AbstractBuild.java:710)
+		at hudson.model.Run.execute(Run.java:1865)
+		at hudson.model.FreeStyleBuild.run(FreeStyleBuild.java:44)
+		at hudson.model.ResourceController.execute(ResourceController.java:97)
+		at hudson.model.Executor.run(Executor.java:456)
+18-Jun-2026 08:55:36.991 INFO [Handling POST /jenkins/manage/pluginManager/install from 106.213.86.147 : http-nio-8080-exec-28] org.apache.coyote.http11.Http11Processor.service Error parsing HTTP request header
+ Note: further occurrences of HTTP request parsing errors will be logged at DEBUG level.
+	java.lang.IllegalArgumentException: Invalid character found in method name [MGLNDD_44.203.76.78_80800x0a...]. HTTP method names must be tokens
+		at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:402)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:272)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1272)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1797)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:1583)
